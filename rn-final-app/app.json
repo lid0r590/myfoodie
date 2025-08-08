@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "RN Course Final",
+    "slug": "rn-course-final-simple",
+    "scheme": "rnfinal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to let users take photos.",
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to show your position on the map."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "POST_NOTIFICATIONS"
+      ],
+      "useNextNotificationsApi": true
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#ffffff"
+        }
+      ],
+      "expo-camera",
+      "expo-location"
+    ],
+    "extra": {
+      "apiBaseUrl": "https://your-api.example.com",
+      "facebookAppId": "YOUR_FB_APP_ID"
+    }
+  }
+}
